@@ -1,0 +1,13 @@
+﻿product_id,product_name,category,unit_price,stock_quantity,discontinued,created_at
+1,Laptop Pro 14,Electronics,78000,12,0,2023-10-01
+2,Wireless Mouse,Accessories,799,150,0,2023-10-10
+3,Mechanical Keyboard,Accessories,2499,70,0,2023-11-12
+4,USB-C Hub,Accessories,1899,45,0,2023-12-05
+5,Office Chair,Furniture,8500,20,0,2024-01-08
+6,Standing Desk,Furniture,22000,8,0,2024-02-20
+7,27-inch Monitor,Electronics,18500,16,0,2024-03-11
+8,Webcam HD,Electronics,3299,0,0,2024-04-03
+9,Notebook Pack,Stationery,299,200,0,2024-05-17
+10,Old Router,Networking,2499,0,1,2022-06-01
+11,Noise-Cancelling Headset,Electronics,6999,25,0,2024-06-21
+12,Ethernet Cable,Networking,399,300,0,2024-07-14

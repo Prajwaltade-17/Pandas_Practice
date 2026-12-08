@@ -1,0 +1,23 @@
+﻿event_id,order_id,event_time,event_type,city,remarks
+1,1,2025-01-03 12:00:00,PACKED,Pune,Packed at warehouse
+2,1,2025-01-04 08:00:00,PICKED_UP,Pune,Courier collected
+3,1,2025-01-04 16:30:00,IN_TRANSIT,Mumbai,Hub scan
+4,1,2025-01-05 10:00:00,DELIVERED,Pune,Delivered
+5,2,2025-01-05 16:00:00,PACKED,Mumbai,Packed
+6,2,2025-01-06 09:00:00,OUT_FOR_DELIVERY,Mumbai,Out for delivery
+7,2,2025-01-06 14:00:00,DELIVERED,Mumbai,Delivered
+8,4,2025-02-02 18:00:00,PACKED,Pune,Packed
+9,4,2025-02-03 09:00:00,PICKED_UP,Pune,Picked up
+10,4,2025-02-04 11:30:00,IN_TRANSIT,Nagpur,At regional hub
+11,5,2025-02-11 13:00:00,PACKED,Pune,Packed
+12,5,2025-02-12 10:00:00,OUT_FOR_DELIVERY,Pune,Out for delivery
+13,5,2025-02-12 12:15:00,DELIVERED,Pune,Delivered
+14,7,2025-03-01 15:00:00,PACKED,Mumbai,Packed
+15,7,2025-03-02 09:30:00,PICKED_UP,Mumbai,Picked up
+16,7,2025-03-03 17:30:00,DELIVERED,Mumbai,Delivered
+17,9,2025-03-21 13:00:00,PACKED,Pune,Packed
+18,9,2025-03-22 09:00:00,DELIVERY_FAILED,Pune,Customer unavailable
+19,9,2025-03-23 11:00:00,RETURNED,Pune,Returned
+20,12,2025-05-02 17:00:00,PACKED,Mumbai,Packed
+21,12,2025-05-03 10:00:00,PICKED_UP,Mumbai,Picked up
+22,12,2025-05-04 14:00:00,IN_TRANSIT,Pune,At hub

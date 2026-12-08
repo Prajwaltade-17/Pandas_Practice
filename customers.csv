@@ -1,0 +1,15 @@
+﻿customer_id,first_name,last_name,email,phone,city,signup_date,referred_by,customer_status
+1,Amit,Sharma,amit.sharma@example.com,9876543210,Pune,2024-01-10,,ACTIVE
+2,Sneha,Patil,sneha.patil@example.com,9876501234,Mumbai,2024-02-14,1,ACTIVE
+3,Rahul,Desai,rahul.desai@example.com,9876511111,Nagpur,2024-03-01,1,ACTIVE
+4,Priyanka,Joshi,priyanka.joshi@example.com,9876522222,Pune,2024-03-18,2,ACTIVE
+5,Arjun,Mehta,arjun.mehta@example.com,,Nashik,2024-04-02,,INACTIVE
+6,Kavya,Kulkarni,kavya.kulkarni@example.com,9876533333,Mumbai,2024-05-22,2,ACTIVE
+7,Sahil,Kadam,sahil.kadam@example.com,12345,Kolhapur,2024-06-09,,ACTIVE
+8,Riya,Shah,riya.shah@example.com,9876544444,Pune,2024-07-12,4,BLOCKED
+9,Aditya,Nair,,,Nagpur,2024-08-05,,ACTIVE
+10,Pooja,Mane,pooja.mane@example.com,9876555555,Aurangabad,2024-08-19,3,ACTIVE
+11,Irfan,Shaikh,irfan.shaikh@example.com,9876566666,Mumbai,2024-09-11,,ACTIVE
+12,Neha,Chavan,neha.chavan@example.com,9876577777,Pune,2024-10-01,10,ACTIVE
+13,Manav,Reddy,manav.reddy@example.com,9876588888,Nashik,2024-11-15,,INACTIVE
+14,Test,Duplicate,amit.sharma@example.com,9999999999,Pune,2025-01-01,,ACTIVE
