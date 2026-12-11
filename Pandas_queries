@@ -10,3 +10,9 @@ Ans: customer.groupby('city')['customer_id'].count()
 4. Display cities having more than 2 customers.
 Ans: customer.groupby('city')['customer_id'].count().loc[lambda x:x>2]
 
+5. Find the minimum, maximum, and average salary of employees.
+Ans: employee['salary'].agg(['min','max','mean']).round(2)
+
+6. Display all distinct product categories.
+Ans: print(products['category'].unique())
+
