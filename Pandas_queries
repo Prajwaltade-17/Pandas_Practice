@@ -16,3 +16,8 @@ Ans: employee['salary'].agg(['min','max','mean']).round(2)
 6. Display all distinct product categories.
 Ans: print(products['category'].unique())
 
+7. Find customers whose email or phone number is NULL.
+Ans: print(customer[(customer['email'].isna()) & (customer['phone'].isna())])
+
+8. Display all orders placed in January 2025 with status DELIVERED.
+Ans: print(orders[(orders['order_date'].dt.month==1) & (orders['order_date'].dt.year==2025) & (orders['order_status']=='DELIVERED')])
