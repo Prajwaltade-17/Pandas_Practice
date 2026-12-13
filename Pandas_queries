@@ -21,3 +21,14 @@ Ans: print(customer[(customer['email'].isna()) & (customer['phone'].isna())])
 
 8. Display all orders placed in January 2025 with status DELIVERED.
 Ans: print(orders[(orders['order_date'].dt.month==1) & (orders['order_date'].dt.year==2025) & (orders['order_status']=='DELIVERED')])
+
+9. Classify products into Expensive, Moderate, and Cheap based on their unit price.
+Ans: conditions=[products['unit_price']>10000,products['unit_price']>1000]
+choices=['expensive','moderate']
+products['price_cat']=np.select(conditions,choices,default='cheap')	
+print(products.loc[:,['product_id','price_cat']])
+
+
+10. Find the total quantity sold for each product.
+Ans: print(orderi.groupby('product_id')['quantity'].sum())
+
