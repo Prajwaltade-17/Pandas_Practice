@@ -41,5 +41,4 @@ Ans: df_=pd.merge(customer,orders,on='customer_id',how='left')
 print(df_.groupby('customer_id')['order_id'].agg(lambda x:' , '.join(x.astype(str))).reset_index())
 
 
-Ans: print(orderi.groupby('product_id')['quantity'].sum())
 
