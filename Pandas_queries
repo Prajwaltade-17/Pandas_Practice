@@ -28,7 +28,18 @@ choices=['expensive','moderate']
 products['price_cat']=np.select(conditions,choices,default='cheap')	
 print(products.loc[:,['product_id','price_cat']])
 
-
 10. Find the total quantity sold for each product.
+Ans:print(orderi.groupby('product_id')['quantity'].sum())
+
+11. Display employee names along with their department names.
+Ans: df_=pd.merge(employee,department,on='department_id',how='inner')
+df_.loc[:,['first_name','last_name','department_name']]
+
+
+12. Display all customers and their order IDs, including customers who have never placed an order.
+Ans: df_=pd.merge(customer,orders,on='customer_id',how='left')
+print(df_.groupby('customer_id')['order_id'].agg(lambda x:' , '.join(x.astype(str))).reset_index())
+
+
 Ans: print(orderi.groupby('product_id')['quantity'].sum())
 
