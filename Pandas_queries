@@ -40,5 +40,19 @@ df_.loc[:,['first_name','last_name','department_name']]
 Ans: df_=pd.merge(customer,orders,on='customer_id',how='left')
 print(df_.groupby('customer_id')['order_id'].agg(lambda x:' , '.join(x.astype(str))).reset_index())
 
+13. Display customer name, order ID, product name, quantity, and order date.
+Ans: df=(customer.merge(orders,on='customer_id',how='inner')
+            .merge(orderi,on='order_id',how='inner')
+            .merge(products,on='product_id',how='inner')
+)
+df.loc[:,['first_name','last_name','order_id','product_name','quantity','order_date']]
+
+
+14. Calculate total revenue for each product category.
+Ans: df=products.merge(orderi,on='product_id',how='inner')
+df['total']=((df['unit_price_y']-df['item_discount'])*df['quantity'])
+print(df.groupby('category')['total'].sum().reset_index())
+
+
 
 
