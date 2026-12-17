@@ -53,6 +53,17 @@ Ans: df=products.merge(orderi,on='product_id',how='inner')
 df['total']=((df['unit_price_y']-df['item_discount'])*df['quantity'])
 print(df.groupby('category')['total'].sum().reset_index())
 
+15. Display each customer's total number of orders, successful payment count, and total amount paid.
+Ans: df=orders.merge(payment,on='order_id',how='inner')
+df_filteres=df[df['payment_status']=='SUCCESS']
+print(df_filteres.groupby('customer_id').agg({'order_id':'count','amount':'sum'}))
+
+
+16. Display employee names along with their manager names.
+Ans: df=employee.merge(employee,left_on='manager_id',right_on='employee_id',how='inner')
+print(df.loc[:,['first_name_x','last_name_x','first_name_y','last_name_y']])
+
+
 
 
 
