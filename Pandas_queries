@@ -63,6 +63,15 @@ print(df_filteres.groupby('customer_id').agg({'order_id':'count','amount':'sum'}
 Ans: df=employee.merge(employee,left_on='manager_id',right_on='employee_id',how='inner')
 print(df.loc[:,['first_name_x','last_name_x','first_name_y','last_name_y']])
 
+17. Find products whose unit price is greater than the overall average product price.
+Ans: avg=products['unit_price'].mean()
+print(products[products['unit_price']>avg][['product_id','unit_price']])
+
+
+18. Find customers who have placed more orders than the average number of orders per customer.
+Ans: customer_count=orders.groupby('customer_id')['order_id'].count()
+avg=customer_count.mean()
+print(customer_count[customer_count>avg].index)
 
 
 
