@@ -73,6 +73,13 @@ Ans: customer_count=orders.groupby('customer_id')['order_id'].count()
 avg=customer_count.mean()
 print(customer_count[customer_count>avg].index)
 
+19. Find the second-highest distinct employee salary.
+Ans: print(employee.loc[employee['salary'].rank(method='dense',ascending=False)==2,['employee_id','salary']])
+
+
+20. Find the top 2 most expensive products in each category.
+Ans: print(products[products.groupby('category')['unit_price'].rank(method='dense',ascending=False)<=3])
+
 
 
 
