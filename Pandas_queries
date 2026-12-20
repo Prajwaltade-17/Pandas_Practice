@@ -80,6 +80,18 @@ Ans: print(employee.loc[employee['salary'].rank(method='dense',ascending=False)=
 20. Find the top 2 most expensive products in each category.
 Ans: print(products[products.groupby('category')['unit_price'].rank(method='dense',ascending=False)<=3])
 
+21. Find duplicate customer email addresses and their occurrence counts.
+Ans: count=customer.groupby('email')['email'].count().reset_index(name='count')
+print(count[count['count']>1])
+
+
+22. Rank customers based on their total spending.
+Ans: DF=pd.merge(orders,payment,on='order_id',how='inner')
+DF=DF.groupby('customer_id')['amount'].sum().reset_index(name='total')
+DF['rnk']=DF['total'].rank(method='dense',ascending=False)
+print(DF.sort_values(by='rnk'))
+
+
 
 
 
