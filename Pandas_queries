@@ -91,6 +91,20 @@ DF=DF.groupby('customer_id')['amount'].sum().reset_index(name='total')
 DF['rnk']=DF['total'].rank(method='dense',ascending=False)
 print(DF.sort_values(by='rnk'))
 
+23. Find the delivery duration for each order.
+Ans: df=pd.merge(delivery,orders,on='order_id',how='inner')
+df['event_time']=pd.to_datetime(df['event_time'])
+df['order_date']=pd.to_datetime(df['order_date'])
+print(df.loc[(df['order_status']=='DELIVERED') & (df['event_type']=='DELIVERED'),['order_id']].assign(diff=(df['event_time']-df['order_date']).dt.days))
+
+
+24. Display each customer's previous order date alongside their current order date.
+Ans: orders=orders.sort_values(by='order_date')
+orders['prev_date']=orders.groupby('customer_id')['order_date'].shift(1)
+orders['rnk'] = orders.groupby('customer_id')['order_date'].rank(method='first', ascending=False).astype(int)
+print(orders[orders['rnk']==1])
+
+
 
 
 
