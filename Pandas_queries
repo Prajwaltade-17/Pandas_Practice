@@ -104,6 +104,17 @@ orders['prev_date']=orders.groupby('customer_id')['order_date'].shift(1)
 orders['rnk'] = orders.groupby('customer_id')['order_date'].rank(method='first', ascending=False).astype(int)
 print(orders[orders['rnk']==1])
 
+25. Calculate cumulative monthly revenue, excluding cancelled and returned orders.
+Ans: df=pd.merge(orders,payment,on='order_id',how='inner')
+df=df[(df['order_status']=='DELIVERED') & (df['payment_status']=='SUCCESS')]
+df=df.sort_values('order_date')
+df['cumulative_sum']=df['amount'].cumsum()
+print(df.loc[:,['order_id','cumulative_sum']])
+
+26. Find customers who have never placed an order.
+Ans: df=customer.merge(orders,on='customer_id',how='left')
+print(df.loc[df['order_id'].isna(),'customer_id'])
+
 
 
 
